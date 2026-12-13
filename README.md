@@ -56,3 +56,7 @@ Ne jamais commiter `.env.local`, `.env.production`, mots de passe, clés service
 
 ## Contribuer
 Mettre à jour le document spécialisé et cet état exécutif; dater les changements; fournir la commande et une preuve expurgée; distinguer local, distant et E2E; ne jamais consigner de secret.
+
+## License
+
+See [LICENSING.md](LICENSING.md) for the exact scope.
